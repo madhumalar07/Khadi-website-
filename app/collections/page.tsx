@@ -71,9 +71,13 @@ export default function Page() {
 </div>
 </div>
 {/* Bento-style Asymmetric Grid */}
-<div className="flex flex-wrap gap-4 mb-8 border-b border-outline-variant/30 pb-4"><button className="px-6 py-2 rounded-full bg-primary text-white font-label-md text-label-md">All</button><button className="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-primary-container/20 transition-colors font-label-md text-label-md">Men's Collection</button><button className="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-primary-container/20 transition-colors font-label-md text-label-md">Women's Collection</button></div><div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+<div className="flex flex-wrap gap-4 mb-8 border-b border-outline-variant/30 pb-4">
+  <Link href="/collections" className="px-6 py-2 rounded-full bg-primary text-white font-label-md text-label-md">All</Link>
+  <Link href="/collections/mens" className="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-primary-container/20 transition-colors font-label-md text-label-md">Men's Collection</Link>
+  <Link href="/collections/womens" className="px-6 py-2 rounded-full bg-surface-container text-on-surface-variant hover:bg-primary-container/20 transition-colors font-label-md text-label-md">Women's Collection</Link>
+</div><div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
 {/* Product Card 1 */}
-<Link href="/product/1" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)] block">
+<Link href="/product/womens-saree" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)] block">
 <div className="absolute top-2 left-2 z-10 flex flex-col gap-1">
 <span className="bg-tertiary-container text-on-tertiary-container font-label-md text-label-md text-[10px] px-2 py-1 rounded-sm uppercase tracking-wider">New</span>
 </div>
@@ -100,7 +104,7 @@ export default function Page() {
 </div>
 </Link>
 {/* Product Card 2 (Featured/Taller) */}
-<Link href="/product/1" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)] sm:col-span-2 xl:col-span-1 xl:row-span-2 block">
+<Link href="/product/mens-shirt" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)] sm:col-span-2 xl:col-span-1 xl:row-span-2 block">
 <div className="absolute top-2 left-2 z-10 flex flex-col gap-1">
 <span className="bg-[#C49A6C] text-white font-label-md text-label-md text-[10px] px-2 py-1 rounded-sm uppercase tracking-wider">-15% Off</span>
 </div>
@@ -131,7 +135,7 @@ export default function Page() {
 </div>
 </Link>
 {/* Product Card 3 */}
-<article className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]">
+<Link href="/product/womens-zari" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]">
 <button className="absolute top-2 right-2 z-10 text-on-surface-variant hover:text-error transition-colors p-2 bg-white/50 rounded-full backdrop-blur-sm">
 <span className="material-symbols-outlined text-[20px]">favorite</span>
 </button>
@@ -154,9 +158,9 @@ export default function Page() {
 <span className="material-symbols-outlined text-[18px]">shopping_bag</span> Add to Cart
                         </button>
 </div>
-</article>
+</Link>
 {/* Product Card 4 */}
-<article className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]">
+<Link href="/product/mens-dhoti" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]">
 <button className="absolute top-2 right-2 z-10 text-on-surface-variant hover:text-error transition-colors p-2 bg-white/50 rounded-full backdrop-blur-sm">
 <span className="material-symbols-outlined text-[20px]">favorite</span>
 </button>
@@ -178,9 +182,9 @@ export default function Page() {
 <span className="material-symbols-outlined text-[18px]">shopping_bag</span> Add to Cart
                         </button>
 </div>
-</article>
+</Link>
 {/* Product Card 5 */}
-<article className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]">
+<Link href="/product/womens-bundle" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]">
 <button className="absolute top-2 right-2 z-10 text-on-surface-variant hover:text-error transition-colors p-2 bg-white/50 rounded-full backdrop-blur-sm">
 <span className="material-symbols-outlined text-[20px]">favorite</span>
 </button>
@@ -202,8 +206,8 @@ export default function Page() {
 <span className="material-symbols-outlined text-[18px]">shopping_bag</span> Add to Cart
                         </button>
 </div>
-</article>
-<article className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]"><button className="absolute top-2 right-2 z-10 text-on-surface-variant hover:text-error transition-colors p-2 bg-white/50 rounded-full backdrop-blur-sm"><span className="material-symbols-outlined text-[20px]">favorite</span></button><div className="relative aspect-[3/4] overflow-hidden bg-surface-container-low p-2"><div className="w-full h-full border border-[#E8D5B7]/50 relative"><img className="w-full h-full object-cover object-center mix-blend-multiply group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp0hAYOn2cGay62Hni975H9ELVWYk9-T7tMzUdY_2FKEQ0JTZ2C600Tju0pC8B3jn_9OpRgwm1FyM4qiEW2FRWJxlX9AYyybOZ3sMjoTgxgPBYwqXPbTrvgwmaeKuFjQZ6idYONCjG8JZ3X85XdvnbpHB3RlmvArEt4VNEwHqAEltqMvIg9q8q6rxzDwSk2AiOY9uK5w1G-DJDZSXE6upMgikl5gzTMo4QQNRH5yIZwjZDU_v7scUf1U8kqz9tNgk6FcbdYFatYBI" /></div></div><div className="p-4 flex flex-col flex-grow"><div className="flex flex-wrap gap-1 mb-2"><span className="bg-[#F5ECD7] text-secondary font-label-md text-label-md text-[11px] px-2 py-0.5 rounded-sm">Women's Tops</span></div><h3 className="font-headline-md text-headline-md text-on-background text-lg leading-tight mb-1">Hand-embroidered Khadi Top</h3><p className="font-body-md text-body-md text-on-surface-variant text-sm mb-3">Artisanal details on soft breathable cotton.</p><div className="mt-auto flex items-center justify-between pb-4"><span className="font-headline-md text-headline-md text-primary text-xl">₹1,850</span></div><button className="w-full bg-transparent border-[1.5px] border-[#8B5E3C] text-primary hover:bg-[#8B5E3C] hover:text-white font-label-md text-label-md py-2 rounded-sm transition-colors duration-300 flex items-center justify-center gap-2"><span className="material-symbols-outlined text-[18px]">shopping_bag</span> Add to Cart</button></div></article></div>
+</Link>
+<Link href="/product/womens-top" className="group bg-[#FFFDF8] border border-[#E8D5B7] rounded flex flex-col relative overflow-hidden transition-all duration-300 hover:shadow-[0_8px_24px_rgba(139,94,60,0.08)]"><button className="absolute top-2 right-2 z-10 text-on-surface-variant hover:text-error transition-colors p-2 bg-white/50 rounded-full backdrop-blur-sm"><span className="material-symbols-outlined text-[20px]">favorite</span></button><div className="relative aspect-[3/4] overflow-hidden bg-surface-container-low p-2"><div className="w-full h-full border border-[#E8D5B7]/50 relative"><img className="w-full h-full object-cover object-center mix-blend-multiply group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp0hAYOn2cGay62Hni975H9ELVWYk9-T7tMzUdY_2FKEQ0JTZ2C600Tju0pC8B3jn_9OpRgwm1FyM4qiEW2FRWJxlX9AYyybOZ3sMjoTgxgPBYwqXPbTrvgwmaeKuFjQZ6idYONCjG8JZ3X85XdvnbpHB3RlmvArEt4VNEwHqAEltqMvIg9q8q6rxzDwSk2AiOY9uK5w1G-DJDZSXE6upMgikl5gzTMo4QQNRH5yIZwjZDU_v7scUf1U8kqz9tNgk6FcbdYFatYBI" /></div></div><div className="p-4 flex flex-col flex-grow"><div className="flex flex-wrap gap-1 mb-2"><span className="bg-[#F5ECD7] text-secondary font-label-md text-label-md text-[11px] px-2 py-0.5 rounded-sm">Women's Tops</span></div><h3 className="font-headline-md text-headline-md text-on-background text-lg leading-tight mb-1">Hand-embroidered Khadi Top</h3><p className="font-body-md text-body-md text-on-surface-variant text-sm mb-3">Artisanal details on soft breathable cotton.</p><div className="mt-auto flex items-center justify-between pb-4"><span className="font-headline-md text-headline-md text-primary text-xl">₹1,850</span></div><button className="w-full bg-transparent border-[1.5px] border-[#8B5E3C] text-primary hover:bg-[#8B5E3C] hover:text-white font-label-md text-label-md py-2 rounded-sm transition-colors duration-300 flex items-center justify-center gap-2"><span className="material-symbols-outlined text-[18px]">shopping_bag</span> Add to Cart</button></div></Link></div>
 {/* Pagination (Thread style) */}
 <div className="mt-12 flex justify-center items-center gap-4">
 <button className="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant hover:border-[#C49A6C] hover:text-[#C49A6C] transition-colors">

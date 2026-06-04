@@ -1,3 +1,5 @@
+import Link from "next/link";
+import WishlistButton from "../../../components/WishlistButton";
 export default function Page() {
   return (
     <main className="lg:ml-64 min-h-screen">
@@ -73,12 +75,10 @@ export default function Page() {
 <div className="flex-grow">
 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8">
 {/* Product 1 */}
-<div className="group">
+<Link href="/product/home-bedsheet" className="group block">
 <div className="aspect-[4/5] bg-[#FFFDF8] border border-[#E8D5B7] rounded-lg overflow-hidden relative linen-texture">
 <img className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A luxurious high-resolution close-up of a hand-spun cream-colored khadi cotton bedsheet set neatly folded on a rustic wooden bench. The lighting is soft and natural, coming from a side window, highlighting the organic texture and slight imperfections of the weave. The overall aesthetic is calm, artisanal, and grounded in Indian heritage textiles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxPJZ6m_XG18k7or0VpsjTm_5orafmEt2Fl1tU_QA3cxnc7oQ7qcjc4Rgy6Q7WAFGnFv239AgxsJWBhCzrrHKftyXS-r__FBwA8lQueuB7lG-iy038Azsm1WKaVMJXTY81jWCrSMateZbzMEGAFRU1QI0IlPxAQ8uvNTeXrBl96hSlfTpIf9FtLi6VQF2fhXSIC5SRXAZYZbPwj127LeJksLlUgf17LeQby-JaX3Q7TL1UsT7fK7DDKB8YV6Id32EijtPyl6M24ec"/>
-<button className="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all">
-<span className="material-symbols-outlined">favorite</span>
-</button>
+<WishlistButton productId="home-bedsheet" />
 <div className="absolute bottom-4 left-4">
 <span className="bg-secondary-container text-on-secondary-container px-3 py-1 text-[10px] font-bold uppercase tracking-tighter rounded-sm">Hand-spun</span>
 </div>
@@ -88,63 +88,55 @@ export default function Page() {
 <p className="font-label-md text-label-md text-outline">Natural/Cream, Queen Size</p>
 <p className="font-headline-md text-headline-md text-primary mt-2">₹2,450</p>
 </div>
-</div>
+</Link>
 {/* Product 2 */}
-<div className="group">
+<Link href="/product/home-cushion" className="group block">
 <div className="aspect-[4/5] bg-[#FFFDF8] border border-[#E8D5B7] rounded-lg overflow-hidden relative linen-texture">
 <img className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Two beautiful indigo blue block-print cushion covers featuring traditional Indian dabu patterns arranged on a light-colored jute rug. The blue is deep and vibrant, contrasted against the warm beige of the base fabric. The atmosphere is cozy and artisanal, shot with a shallow depth of field to emphasize the intricate printed details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfhSmaGX8cCvDFqAjaSGq-i5laZNdJT3kc0SKfB2bW0WOJ-cdcoj8aI85yxf_c7VI6NbhmODhRQwIlVdmXRxkEBGEbMDroPX3FCgce6pvFu9cjNQwRvkO3lRnPHPV5yvTCCd5-oudkKBPkZZcJIi6J1uR90fXGT2KUTRVPXly0MJ9-NjujbQlrd2Fhix6PtyDJVgVqdOcAD6ixbw28Zs3uQslhVUs-7Fgf4M52AmOERO2G-bK5T5DZRazpMlbJJwTBox6YPXqGVd8"/>
-<button className="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all">
-<span className="material-symbols-outlined">favorite</span>
-</button>
+<WishlistButton productId="home-cushion" />
 </div>
 <div className="mt-4 space-y-1">
 <h3 className="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Indigo Block-print Cushion Cover</h3>
 <p className="font-label-md text-label-md text-outline">Set of 2</p>
 <p className="font-headline-md text-headline-md text-primary mt-2">₹850</p>
 </div>
-</div>
+</Link>
 {/* Product 3 */}
-<div className="group">
+<Link href="/product/home-towel" className="group block">
 <div className="aspect-[4/5] bg-[#FFFDF8] border border-[#E8D5B7] rounded-lg overflow-hidden relative linen-texture">
 <img className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A stack of four waffle-weave handloom towels in a warm mustard yellow color, draped over a minimal bamboo ladder in a bright, airy bathroom setting. The honeycomb texture of the waffle weave is clearly visible, conveying high absorbency and soft tactile quality. The palette is dominated by earthy yellow and warm whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYSwDpBaXGt5ZsyX7hCQAnuP3MBOic5o1Ncmj9xgNy9M6mtDCKkaIFj-3o6YZ-su5cLMWYb0rQQ85Lmo5IXyUOdlObRpophr8kKDZ4JComSiK6yTpva1GqMiE0SVNdwtxGr46snJbatQxv-7of2SWNjKWrHoJR3C3F41hc3sP0l-WbGVRz4iK9afIVe1nELMxTyiomC48rE9AMly2LZkfgLYYOAUhr2clvC5k_Z6W-U29Btr8w43IVlLiTzkow_2Ut88F4yjBvayE"/>
-<button className="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all">
-<span className="material-symbols-outlined">favorite</span>
-</button>
+<WishlistButton productId="home-towel" />
 </div>
 <div className="mt-4 space-y-1">
 <h3 className="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Waffle Weave Handloom Towel</h3>
 <p className="font-label-md text-label-md text-outline">Set of 4, Mustard Yellow</p>
 <p className="font-headline-md text-headline-md text-primary mt-2">₹1,200</p>
 </div>
-</div>
+</Link>
 {/* Product 4 */}
-<div className="group">
+<Link href="/product/home-throw" className="group block">
 <div className="aspect-[4/5] bg-[#FFFDF8] border border-[#E8D5B7] rounded-lg overflow-hidden relative linen-texture">
 <img className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A textured khadi throw blanket in a rich earthy brown tone draped over the arm of a mid-century modern wooden armchair. The fabric shows a heavy, tactile weave with visible hand-spun irregularities. The room is filled with warm, golden-hour sunlight that creates soft shadows, emphasizing the blanket's depth and artisanal soul." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBY0dvji9mndprrW7FzxMZfrhgM6ChZKfcdfye5RrgaHI7YPYCUCB6q4VSYgmV6ONoXKPH8lkdO9PRA7NFitE2E8FAlYZ2b8I5ynpnGvoy9BoW5W1CrvcF3Xs3x2LbM9SO1MJGypnTsa2raaFRaBAYJNkB1YDvQSGLEryygSYw6whyNvBaqBKbEl0kKmCVMwaT7Wdl-Nr15LJEWHrDzkM0XkzBE6nJ4P1-9Cd7APZ_OQIwfDI3yQrTISsGSCqGNy_6vMUrksQS42c"/>
-<button className="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all">
-<span className="material-symbols-outlined">favorite</span>
-</button>
+<WishlistButton productId="home-throw" />
 </div>
 <div className="mt-4 space-y-1">
 <h3 className="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Textured Khadi Throw</h3>
 <p className="font-label-md text-label-md text-outline">Earthy Brown</p>
 <p className="font-headline-md text-headline-md text-primary mt-2">₹1,800</p>
 </div>
-</div>
+</Link>
 {/* Product 5 */}
-<div className="group">
+<Link href="/product/home-bolster" className="group block">
 <div className="aspect-[4/5] bg-[#FFFDF8] border border-[#E8D5B7] rounded-lg overflow-hidden relative linen-texture">
 <img className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An elegant white khadi bolster cover with intricate gold thread embroidery in floral motifs, resting on a white bed. The embroidery is delicate and reflects a soft sheen. The image has a high-key, bright aesthetic with an focus on the traditional Indian craftsmanship and luxury slow fashion appeal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiBhVJUpLWjSfEjZ9pHMef4Dq5WS-v6QqMIofcaeNiy6WAkG75aRV03XRG2hIFSiYTk--42mDat2CaeJm3CHT8Yddbx9PFrcPBwUkO-AgaVuyOLK5vhBMWOgqodhfLEg77g69MbNNmhIzD5nXjv2-Wnfr_kyuNs0JZ-qpX-0N11I4_btEQBYksU1kFKoVuLByCys8jpr0RXQuvyQQeapZdDNYRoBO81LRuUEMfYm7QwB_CAOuay22Z46A3My8iqNy_FmVgEtT1eKc"/>
-<button className="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all">
-<span className="material-symbols-outlined">favorite</span>
-</button>
+<WishlistButton productId="home-bolster" />
 </div>
 <div className="mt-4 space-y-1">
 <h3 className="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Embroidered Bolster Cover</h3>
 <p className="font-label-md text-label-md text-outline">White/Gold</p>
 <p className="font-headline-md text-headline-md text-primary mt-2">₹950</p>
 </div>
-</div>
+</Link>
 {/* Featured Teaser Card */}
 <div className="aspect-[4/5] rounded-lg p-8 flex flex-col justify-between bg-primary-container text-white relative overflow-hidden group">
 <div className="absolute inset-0 opacity-10 pointer-events-none">

@@ -1,4 +1,19 @@
+"use client";
+
+import { useState } from "react";
+
 export default function Page() {
+  const [page, setPage] = useState(1);
+
+  const handleReceipt = (e: React.MouseEvent) => {
+    e.preventDefault();
+    alert("Downloading receipt...");
+  };
+
+  const handleRetry = () => {
+    alert("Retrying payment...");
+  };
+
   return (
     <main className="relative z-10 max-w-container-max mx-auto px-margin-desktop py-12">
 {/* Page Header */}
@@ -36,12 +51,12 @@ export default function Page() {
 <span className="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline" data-icon="calendar_today">calendar_today</span>
 <input className="w-full bg-white border-b-2 border-[#C49A6C] py-2 pl-10 pr-4 text-body-md focus:outline-none focus:border-primary transition-colors rounded-t-sm" placeholder="Jan 01, 2024 - Dec 31, 2024" type="text"/>
 </div>
-<button className="bg-white px-4 py-2 flex items-center gap-2 border border-outline-variant hover:bg-surface transition-all rounded-lg text-label-md font-label-md">
+<button onClick={() => alert("Filter applied!")} className="bg-white px-4 py-2 flex items-center gap-2 border border-outline-variant hover:bg-surface transition-all rounded-lg text-label-md font-label-md">
 <span className="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
                     Filter
                 </button>
 </div>
-<button className="bg-primary text-white px-6 py-2 rounded-lg flex items-center gap-2 hover:opacity-90 transition-all font-label-md text-label-md">
+<button onClick={() => alert("Statement exported successfully!")} className="bg-primary text-white px-6 py-2 rounded-lg flex items-center gap-2 hover:opacity-90 transition-all font-label-md text-label-md">
 <span className="material-symbols-outlined" data-icon="download">download</span>
                 Export Statement
             </button>
@@ -77,10 +92,10 @@ export default function Page() {
 <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Success</span>
 </td>
 <td className="p-4 text-right">
-<a className="text-primary hover:underline font-label-md text-label-md flex items-center justify-end gap-1" href="#">
+<button onClick={handleReceipt} className="text-primary hover:underline font-label-md text-label-md flex items-center justify-end gap-1 w-full">
 <span className="material-symbols-outlined text-sm" data-icon="description">description</span>
                                 Receipt
-                            </a>
+                            </button>
 </td>
 </tr>
 {/* Row 2: Refunded */}
@@ -99,10 +114,10 @@ export default function Page() {
 <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Refunded</span>
 </td>
 <td className="p-4 text-right">
-<a className="text-primary hover:underline font-label-md text-label-md flex items-center justify-end gap-1" href="#">
+<button onClick={handleReceipt} className="text-primary hover:underline font-label-md text-label-md flex items-center justify-end gap-1 w-full">
 <span className="material-symbols-outlined text-sm" data-icon="description">description</span>
                                 Receipt
-                            </a>
+                            </button>
 </td>
 </tr>
 {/* Row 3: Pending */}
@@ -140,7 +155,7 @@ export default function Page() {
 <span className="bg-red-100 text-red-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Failed</span>
 </td>
 <td className="p-4 text-right">
-<button className="bg-primary-container text-white px-3 py-1 rounded text-xs hover:bg-primary transition-colors">Retry</button>
+<button onClick={handleRetry} className="bg-primary-container text-white px-3 py-1 rounded text-xs hover:bg-primary transition-colors">Retry</button>
 </td>
 </tr>
 {/* Row 5: Success */}
@@ -159,10 +174,10 @@ export default function Page() {
 <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Success</span>
 </td>
 <td className="p-4 text-right">
-<a className="text-primary hover:underline font-label-md text-label-md flex items-center justify-end gap-1" href="#">
+<button onClick={handleReceipt} className="text-primary hover:underline font-label-md text-label-md flex items-center justify-end gap-1 w-full">
 <span className="material-symbols-outlined text-sm" data-icon="description">description</span>
                                 Receipt
-                            </a>
+                            </button>
 </td>
 </tr>
 </tbody>
@@ -170,15 +185,15 @@ export default function Page() {
 </div>
 {/* Pagination */}
 <div className="mt-8 flex justify-center items-center gap-4">
-<button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors disabled:opacity-50">
+<button onClick={() => setPage(Math.max(1, page - 1))} className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors disabled:opacity-50">
 <span className="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
 </button>
 <div className="flex items-center gap-2">
-<span className="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</span>
-<span className="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center cursor-pointer transition-colors">2</span>
-<span className="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center cursor-pointer transition-colors">3</span>
+<button onClick={() => setPage(1)} className={`w-10 h-10 rounded-full flex items-center justify-center font-bold transition-colors ${page === 1 ? 'bg-primary text-white' : 'hover:bg-surface-container'}`}>1</button>
+<button onClick={() => setPage(2)} className={`w-10 h-10 rounded-full flex items-center justify-center font-bold transition-colors ${page === 2 ? 'bg-primary text-white' : 'hover:bg-surface-container'}`}>2</button>
+<button onClick={() => setPage(3)} className={`w-10 h-10 rounded-full flex items-center justify-center font-bold transition-colors ${page === 3 ? 'bg-primary text-white' : 'hover:bg-surface-container'}`}>3</button>
 </div>
-<button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
+<button onClick={() => setPage(Math.min(3, page + 1))} className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
 <span className="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
 </button>
 </div>
